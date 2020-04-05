@@ -4,7 +4,7 @@
 
 ## 1. Start an authentication request via the API
 ```
-POST https://api.mcauth.org/auth/start
+POST https://api.minecraft.id/auth/start
 ```
 ### Parameters
 Name | Type | Description
@@ -26,7 +26,7 @@ status | string | Status of the request (Should be `STARTED` for this endpoint)
 
 ## 2. Redirect user to start authentication
 ```
-GET https://api.mcauth.org/auth/authorize/<id>
+GET https://api.minecraft.id/auth/authorize/<id>
 ```
 ### Parameters
 Name | Type | Description
@@ -55,7 +55,7 @@ code | string | The 'code' you received in the start request
 
 ## 4. Check the authentication result via the API
 ```
-POST https://api.mcauth.org/auth/status/<id>
+POST https://api.minecraft.id/auth/status/<id>
 ```
 ### Parameters
 Name | Type | Description
