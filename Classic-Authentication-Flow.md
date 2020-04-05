@@ -1,6 +1,6 @@
 # Authentication Flow (Classic)
 
-![](https://i.imgur.com/5HlcY3u.jpg)
+![](https://i.imgur.com/CqFFgSV.jpg)
 
 ## 1. Start an authentication request via the API
 ```
