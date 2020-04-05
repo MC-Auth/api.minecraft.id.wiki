@@ -1,6 +1,6 @@
 # Authentication Flow (Gateway)
 
-![](https://i.imgur.com/hmMMlco.jpg)
+![](https://i.imgur.com/IFozIgP.jpg)
 
 ## 1. Redirect the user to MinecraftID
 ```
