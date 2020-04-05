@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/hmMMlco.jpg)
 
-## 1. Redirect the user to MCAuth
+## 1. Redirect the user to MinecraftID
 ```
 https://api.minecraft.id/gateway/start/{username}
 ```
@@ -48,4 +48,4 @@ valid | boolean | Whether the request is valid & the username was successfully c
 ## Notes
 - The `code` returned by step #2 is temporary and not intended to be stored by your application. It will expire right after you call the verify-route
 - If you need to verify access to your application multiple times, you should create your own credentials and store it e.g. in the user's cookies
-- To renew the user's code, you can simply redirect the user to the start-route once again - if the authentication did not yet expire on MCAuth, you will immediately receive another callback with a new code
+- To renew the user's code, you can simply redirect the user to the start-route once again - if the authentication did not yet expire on MinecrafTID, you will immediately receive another callback with a new code
