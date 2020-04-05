@@ -4,7 +4,7 @@
 
 ## 1. Redirect the user to MCAuth
 ```
-https://api.mcauth.org/gateway/start/{username}
+https://api.minecraft.id/gateway/start/{username}
 ```
 ### Parameters
 Name | Type | Description
@@ -30,7 +30,7 @@ mcauth_code | string | If the authentication was successful, the code used to ve
 
 ## 3. You check against the API if the authentication is valid
 ```
-POST https://api.mcauth.org/gateway/verify/{username}
+POST https://api.minecraft.id/gateway/verify/{username}
 ```
 ### Parameters
 Name | Type | Description
