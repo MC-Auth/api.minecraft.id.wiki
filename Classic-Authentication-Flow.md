@@ -34,6 +34,7 @@ Name | Type | Description
 id | string | ID returned by the start request
 request_id | string | Same as the `request_id` from the start request
 username | string | Username to authenticate - Same as `username` from the start request  
+style    | string | (optional) `simple` for simple style
 
 
 (2.1. User logs into the Minecraft server with their account and verifies it via a token)  
