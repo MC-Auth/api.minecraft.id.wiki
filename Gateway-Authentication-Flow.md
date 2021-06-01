@@ -11,6 +11,8 @@ Name | Type | Description
 -----|------|------------
 username | string | The username to authenticate
 callback | string | An URL to send the user to after the authentication is finished  
+style    | string | (optional) `simple` for simple style
+
 
 - This request will either trigger a new authentication in Minecraft (the user has to login to Minecraft), or call the callback URL immediately if the authentication is still valid
 
